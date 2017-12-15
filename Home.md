@@ -11,8 +11,6 @@ The Auduino is a sound synthesiser based on the [Arduino platform](http://arduin
   * [Aiden's Auduino](http://www.flickr.com/photos/7175086@N05/3066332467/in/pool-72216309@N00)
   * [xndr77's beautifully cased Auduino](http://www.flickr.com/photos/machinecollective/sets/72157610797368431/)
   * [Medaispoca](http://www.vimeo.com/2473393)
-  * [Berit Greinke](http://textilefutures.co.uk/exchange/bin/view/TextileFutures/SHhH)
-  * [Adam Franchino's Ant Farm](http://adamfranchino.net/2010/04/26/arduino-ant-farm/)
   * Note And Volts
     * [Part 1](http://www.notesandvolts.com/2014/07/build-auduino-granular-synth-part-1.html)
     * [Part 2](http://www.notesandvolts.com/2014/08/build-auduino-granular-synth-part-2.html)
