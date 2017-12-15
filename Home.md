@@ -7,7 +7,7 @@ The Auduino is a sound synthesiser based on the [Arduino platform](http://arduin
 
 ## Have a look and a listen
 
-  * [The first Audion](http://www.vimeo.com/2266458)
+  * [The first Audiono](http://www.vimeo.com/2266458)
   * [Aiden's Auduino](http://www.flickr.com/photos/7175086@N05/3066332467/in/pool-72216309@N00)
   * [xndr77's beautifully cased Auduino](http://www.flickr.com/photos/machinecollective/sets/72157610797368431/)
   * [Medaispoca](http://www.vimeo.com/2473393)
@@ -23,7 +23,7 @@ The repetition rate is set by another control.
 
 ## Programming the Arduino
 
-Download the source code from the the [Tinker.it Google Code site.](http://code.google.com/p/tinkerit) Load it into the Arduino environment, set up your board type and serial port, then hit the Upload button. Done. If you've never used Arduino before, you'll need to download the development software from [http://arduino.cc the Arduino site].
+Download the source code from the the [Tinker.it Google Code site.](http://code.google.com/p/tinkerit) Load it into the Arduino environment, set up your board type and serial port, then hit the Upload button. Done. If you've never used Arduino before, you'll need to download the development software from [the Arduino site](http://arduino.cc).
 
 ## Construction
 ![Layout](http://farm4.static.flickr.com/3151/3038569386_fc884579a8_o.png)
